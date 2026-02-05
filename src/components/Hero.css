@@ -1,0 +1,47 @@
+.hero-container {
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset 0 0 0 1000px rgba(88, 24, 31, 0.6);
+    /* Burgundy Overlay */
+    object-fit: contain;
+    background: white;
+    /* Fallback */
+    /* Placeholder background - in a real app would be an image */
+    background: linear-gradient(rgba(88, 24, 31, 0.7), rgba(88, 24, 31, 0.7)), url('https://images.unsplash.com/photo-1610030469983-98e55041d04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center center/cover no-repeat;
+    color: var(--light-text);
+    text-align: center;
+}
+
+.hero-container h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    color: var(--secondary-color);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-container p {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    font-family: var(--font-body);
+    max-width: 600px;
+}
+
+@media screen and (max-width: 960px) {
+    .hero-container h1 {
+        font-size: 3rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .hero-container h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-container p {
+        font-size: 1.2rem;
+    }
+}
